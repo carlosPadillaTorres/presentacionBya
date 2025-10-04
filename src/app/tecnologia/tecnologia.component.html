@@ -1,0 +1,8 @@
+<div class="tech-list">
+  @for(tech of tecnologiasPublicUrl; track tech.nombre){
+  <div class="tech-card">
+    <img [src]="tech.img" [alt]="tech.nombre" class="tech-img" />
+    <div class="tech-name">{{ tech.nombre }}</div>
+  </div>
+  }
+</div>
